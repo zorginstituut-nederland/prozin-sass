@@ -29,6 +29,7 @@
 		// border-radius: 0.5em;
 		overflow: hidden;
 		padding: 0;
+		position: relative;
 
 		.intro-bar {
 			margin-bottom: 1em;
@@ -63,8 +64,12 @@
 			}
 		}
 
-		* {
-			color: black;
+		.toolbar-indicatoren {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 16px;
+			width: 100%;
 		}
 	}
 
